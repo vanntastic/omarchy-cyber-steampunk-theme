@@ -4,6 +4,18 @@ A dark [Omarchy](https://omarchy.org/) theme forked from **Lumon**, pairing cool
 
 ![Preview](preview.png)
 
+## Screenshots
+
+### Desktop & Windows
+
+![Desktop and window preview](screenshots/desktop-preview.png)
+
+### Alternate Wallpapers
+
+| Cyberpunk | Blade Runner |
+| :---: | :---: |
+| ![Cyberpunk](backgrounds/03-cyberpunk.png) | ![Blade Runner](backgrounds/04-bladerunner.png) |
+
 ## Install
 
 ```bash
