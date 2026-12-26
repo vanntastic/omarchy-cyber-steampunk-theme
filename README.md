@@ -1,5 +1,7 @@
 # Cyber Steampunk (Omarchy Theme)
 
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/cyber-steampunk)
+
 A dark [Omarchy](https://omarchy.org/) theme forked from **Lumon**, pairing cool slate-cyan colors with moody cyber-steampunk wallpapers — including a looping 1080p animated cityscape with subtly flickering building lights.
 
 ![Preview](preview.gif)
